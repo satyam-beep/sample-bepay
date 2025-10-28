@@ -100,3 +100,4 @@ Test using Safari on an iOS device or use the Universal Links validator tools.
 ## License
 MIT License - Feel free to use and modify as needed.
 # sample-bepay
+# sample-bepay
